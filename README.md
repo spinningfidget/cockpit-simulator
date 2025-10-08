@@ -8,3 +8,7 @@ HTML, CSS & Javascript
 - Toggle switches (e.g., landing gear, autopilot)
 - Warning lights
 - Simple layout mimicking cockpit panels
+
+###
+
+What Next
