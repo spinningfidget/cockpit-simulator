@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic Cockpit Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Cockpit Simulator</h1>
+  <div class="panel">
+    <div class="indicator">
+      <label>Altitude:</label>
+      <span id="altitude">10000 ft</span>
+    </div>
+    <div class="indicator">
+      <label>Speed:</label>
+      <span id="speed">250 knots</span>
+    </div>
+    <div class="switch">
+      <label>Landing Gear:</label>
+      <button onclick="toggleGear()">Up</button>
+    </div>
+    <div class="switch">
+      <label>Autopilot:</label>
+      <button onclick="toggleAutopilot()">Off</button>
+    </div>
+    <div class="warning" id="warningLight">⚠️ Warning</div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
